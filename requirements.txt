@@ -1,0 +1,7 @@
+# Runtime
+PySide6-Essentials==6.12.1
+mammoth==1.13.1
+olefile==0.47
+striprtf==0.0.35
+lxml==6.2.1
+comtypes==1.5.0

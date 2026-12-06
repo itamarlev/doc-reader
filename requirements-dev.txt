@@ -1,0 +1,4 @@
+-r requirements.txt
+# Tests and building
+python-docx==1.2.0
+pyinstaller==6.22.3

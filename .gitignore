@@ -1,0 +1,14 @@
+# virtual environment
+.venv/
+
+# build output (made by build.ps1 / PyInstaller)
+build/
+build_next/
+dist/
+dist_next/
+*.spec
+build_icon.ico
+
+# Python
+__pycache__/
+*.py[cod]
